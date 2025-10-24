@@ -1,5 +1,13 @@
-## Hi there 👋
+## Hi there, I'm Karyn  👋
 
+## My focus
+
+Data Visualization  | Storytelling With Data | SQL | Python
+
+### Featured Projects
+
+- Analytics Capstone : Link
+- Tableau Dashboard : Link
 <!--
 **Kare1786/Kare1786** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
